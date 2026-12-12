@@ -8,5 +8,5 @@ Every time I sit at my desk to work, I get distracted by my phone, so I designed
 <img width="792" height="559" alt="Screenshot 2026-12-12 154709" src="https://github.com/user-attachments/assets/8b93ea70-36e5-45b2-a81e-dbf940be7b9c" />
 <img width="741" height="650" alt="Screenshot 2026-12-12 154713" src="https://github.com/user-attachments/assets/c2dca083-d21d-44c1-9a51-01da4e5c8e44" />
 
-# Thing to improve
+# Things to improve
 -  Modular slot for pens, stationery, or creative tools, using gridfinity.
